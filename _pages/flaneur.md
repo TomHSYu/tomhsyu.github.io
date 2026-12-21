@@ -10,7 +10,10 @@ excerpt: "Field Notes reviews of applied AI research, implementation guides with
 This is a personal commitment device for the continued consumption of content relevant to data science practitioners/researchers and for honing the craft of writing. 
 
 ## [Field Notes](https://tomhsyu.substack.com){:target="_blank"}
-Weekly reviews of applied AI research, on Substack. [Subscribe](https://tomhsyu.substack.com/subscribe){: .btn .btn--primary .btn--small}{:target="_blank"}
+Weekly reviews of applied AI research, on Substack. Subscribe for free below.
+
+{% include substack-subscribe.html %}
+
 + Dec'26 - Consumers won't stay. Will enterprises? [Post]({% link _posts/2026-12-21-consumers-wont-stay-will-enterprises.md %}){: .btn .btn--success .btn--small} [Substack](https://tomhsyu.substack.com/p/consumers-wont-stay-will-enterprises){: .btn .btn--info .btn--small}{:target="_blank"}
 
 ---

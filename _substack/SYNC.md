@@ -20,3 +20,7 @@ Unpublished drafts never go in this repo (it is public).
 - **policylearning.ai:** freeze it. No new posts; leave it up. It has never published a post, so there is nothing to redirect yet.
 - **Buttondown:** close it. It has no subscribers to migrate and has never sent an issue. Its only signup form is on policylearning.ai, so remove or repoint that form first.
 - **tomhsyu.com sidebar bio** still says "Economist at Amazon Web Services". Update it when convenient.
+
+## Subscribe links
+
+Never link to `tomhsyu.substack.com/subscribe`: it opens the plan-picker page, which looks like a paywall. Use the embed (`{% include substack-subscribe.html %}`, free email signup in place) or `tomhsyu.substack.com/welcome` (Substack's free signup landing).
