@@ -10,7 +10,7 @@ excerpt: "Field Notes reviews of applied AI research, implementation guides with
 This is a personal commitment device for the continued consumption of content relevant to data science practitioners/researchers and for honing the craft of writing. 
 
 ## [Field Notes](https://tomhsyu.substack.com){:target="_blank"}
-Weekly reviews of applied AI research, on Substack. Subscribe for free below.
+Weekly reviews of applied AI research, on Substack.
 
 {% include substack-subscribe.html %}
 
