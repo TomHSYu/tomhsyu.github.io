@@ -7,4 +7,4 @@ I am a data scientist/economist at Ode with Anthropic. Before that, I was an eco
 
 I hold a Ph.D. in Political Economy from the [Stanford Graduate School of Business](https://www.gsb.stanford.edu/programs/phd/academic-experience/students/tom-hyeon-seok-yu){:target="_blank"} and a Master's in Statistics from [Stanford University](https://statistics.stanford.edu/graduate-programs/statistics-ms){:target="_blank"}. My research spanned best-arm identification in multi-armed experiments and survey experiments on political behavior.
 
-I write [Field Notes](https://tomhsyu.substack.com){:target="_blank"}, a weekly review of applied AI research in economics and marketing, and what it means for people putting AI to work. [Subscribe on Substack](https://tomhsyu.substack.com/welcome){: .btn .btn--primary .btn--small}{:target="_blank"}
+I write [Field Notes](https://tomhsyu.substack.com){:target="_blank"}, a weekly review of applied AI research in economics and marketing, and what it means for people putting AI to work. [Subscribe on Substack](https://tomhsyu.substack.com/){: .btn .btn--primary .btn--small}{:target="_blank"}

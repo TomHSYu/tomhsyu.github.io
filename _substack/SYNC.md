@@ -23,4 +23,4 @@ Unpublished drafts never go in this repo (it is public).
 
 ## Subscribe links
 
-Never link to `tomhsyu.substack.com/subscribe`: it opens the plan-picker page, which looks like a paywall. Use the embed (`{% include substack-subscribe.html %}`, free email signup in place) or `tomhsyu.substack.com/welcome` (Substack's free signup landing).
+Every subscribe link points to the Substack homepage, `https://tomhsyu.substack.com/`. New visitors get Substack's welcome screen, which nudges them to subscribe and lets them continue to the site. Never link `/subscribe` (plan picker, reads like a paywall) or use the email embed. The `{% include substack-subscribe.html %}` box is a button to the homepage.
