@@ -4,7 +4,9 @@ permalink: /research/
 date:   2023-11-28
 title: ""
 ---
-### Working Papers
+## Academic Papers (2019–2023)
+Papers from my graduate work at Stanford.
+
 + <span style = "color: #8cd2d5"> Best-Arm Identification in Survey Experiments: Multi-Armed Bandit Algorithms </span> <br style="mso-data-placement:same-cell;" /> (Last Update: November 2023) [Colab Notebook](https://colab.research.google.com/drive/1gXOealg0mTNp9RyXV0JwZ_f6a-YE0Qwa?usp=drive_link){: .btn .btn--warning .btn--small}{:target="_blank"}
     <details><summary style="font-size:85%;"><b>Abstract</b></summary>
     <blockquote style="font-size:85%;"> Experimenters often face the problem of finding an intervention that maximizes a desired outcome or yields the most significant treatment effect relative to a baseline control group. Adaptive experimental designs, which dynamically update treatment assignment probabilities based on observed outcomes, garnered attention as promising means to (1) hasten the discovery of better treatments and (2) improve the precision with which treatment effects are estimated. In an application to a recent intervention tournament that collected and tested 25 interventions for strengthening democratic attitudes, I address whether adaptive algorithms – variants of multi-armed bandits (“MAB”), in particular – can be leveraged to identify the most effective treatment in an efficient manner by proposing and testing a data-driven method of experimental design selection.

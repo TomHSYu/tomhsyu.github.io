@@ -1,8 +1,11 @@
 main:
-  - title: "Flâneuring"
+  - title: "Writing"
     url: /flaneur/
+  - title: "Field Notes"
+    url: "https://tomhsyu.substack.com"
+    target: _blank
   - title: "Research"
     url: /research/
   - title: "Resume"
-    url: "/files/Industry_Resume_Jun2026.pdf"
+    url: "https://www.linkedin.com/in/tom-hs-yu/"
     target: _blank
