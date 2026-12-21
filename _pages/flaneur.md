@@ -11,6 +11,10 @@ This is a personal commitment device for the continued consumption of content re
 
 ## Non-Technical Reviews 
 
+### [Field Notes](https://tomhsyu.substack.com){:target="_blank"}
+Weekly reviews of applied AI research, on Substack. [Subscribe](https://tomhsyu.substack.com/subscribe){: .btn .btn--primary .btn--small}{:target="_blank"}
++ Dec'26 - Consumers won't stay. Will enterprises? [Post]({% link _posts/2026-12-21-consumers-wont-stay-will-enterprises.md %}){: .btn .btn--success .btn--small} [Substack](https://tomhsyu.substack.com/p/consumers-wont-stay-will-enterprises){: .btn .btn--info .btn--small}{:target="_blank"}
+
 ### [OtiumPath](https://otium.asymmetria.ai/){:target="_blank"}
 + Mar'26 Week 4 - A Case for Watching a Seemingly Obvious Midterm Election [Post]({% link _posts/2026-03-22-toms-take-week-4.md %}){: .btn .btn--success .btn--small}
 + Mar'26 Week 1 - Geopolitical Risk Premium [Post]({% link _posts/2026-03-01-toms-take-week-1.md %}){: .btn .btn--success .btn--small}

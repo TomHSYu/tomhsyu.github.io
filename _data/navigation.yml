@@ -1,6 +1,9 @@
 main:
   - title: "Flâneuring"
     url: /flaneur/
+  - title: "Field Notes"
+    url: "https://tomhsyu.substack.com"
+    target: _blank
   - title: "Research"
     url: /research/
   - title: "Resume"
