@@ -7,6 +7,7 @@ tags:
   - Market Commentary
   - Otium Path
 toc: false
+permalink: /op-eds/citrini-2028-scenario/
 ---
 
 TLDR: Citrini's 2028 scenario constructs a plausible left-tail risk — **AI-driven white-collar displacement triggering a consumption collapse, private credit defaults and mortgage market stress — but compresses a structural transition that the current productivity data suggest will unfold over years not quarters.** The displacement risk is also occupationally heterogeneous: workers whose expert tasks get automated face genuine downward mobility while those losing only inexpert tasks retain a skills premium. For investors, the near-term implication is not to position for imminent collapse but to be aware of holdings with moats built on white-collar income assumptions that may erode gradually but surely. **The political implication is less gradual: college-educated workers experiencing unexpected downward mobility represent a new and electorally potent constituency for redistributive policy (i.e., higher taxes for the rich).**

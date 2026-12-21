@@ -21,11 +21,11 @@
 title: Tom (Hyeon Seok) Yu
 email: thyu538@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  economist at AWS. Personal Webpage of Tom Yu
+  Data scientist/economist at Ode with Anthropic. Personal webpage of Tom Yu.
 # baseurl: /about # the subpath of your site, e.g. /blog
 url: https://www.tomhsyu.com # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+twitter_username:
+github_username:  TomHSYu
 
 # Build settings
 theme: minimal-mistakes-jekyll
@@ -52,7 +52,7 @@ analytics:
 author:
   name             : "Tom Yu"
   avatar           : "files/HeadShot.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Economist at Amazon Web Services"
+  bio              : "Data scientist/economist at Ode with Anthropic"
   location         : "Sunnyvale, CA"
   email            :
   links:
@@ -100,6 +100,7 @@ exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
   - vendor
+  - dev_prompt
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
