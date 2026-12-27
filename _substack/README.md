@@ -16,5 +16,6 @@ One folder per issue, `NN-slug/`:
 | # | Issue | Substack | Site post |
 |---|---|---|---|
 | 01 | Consumers won't stay. Will enterprises? | [Link](https://tomhsyu.substack.com/p/consumers-wont-stay-will-enterprises) | `_posts/2026-12-21-consumers-wont-stay-will-enterprises.md` |
+| 02 | How should applied AI services be priced? | [Link](https://tomhsyu.substack.com/p/how-should-applied-ai-services-be) | `_posts/2026-12-27-how-should-applied-ai-services-be.md` |
 
 Other folders: `brand/` (icon, wordmarks, About text), `tools/make_charts.py` (chart script; `pip install matplotlib`).

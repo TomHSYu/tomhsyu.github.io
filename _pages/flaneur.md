@@ -14,6 +14,7 @@ Weekly reviews of applied AI research, on Substack.
 
 {% include substack-subscribe.html %}
 
++ Dec'26 - How should applied AI services be priced? [Post]({% link _posts/2026-12-27-how-should-applied-ai-services-be.md %}){: .btn .btn--success .btn--small} [Substack](https://tomhsyu.substack.com/p/how-should-applied-ai-services-be){: .btn .btn--info .btn--small}{:target="_blank"}
 + Dec'26 - Consumers won't stay. Will enterprises? [Post]({% link _posts/2026-12-21-consumers-wont-stay-will-enterprises.md %}){: .btn .btn--success .btn--small} [Substack](https://tomhsyu.substack.com/p/consumers-wont-stay-will-enterprises){: .btn .btn--info .btn--small}{:target="_blank"}
 
 ---
