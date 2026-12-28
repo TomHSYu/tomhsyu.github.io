@@ -5,10 +5,13 @@ categories:
   - Field Notes
 tags:
   - Applied AI
-  - Consulting
+  - Economics
   - Pricing
-  - Paper Review
+  - AI Agents
+  - Principal-Agent
 toc: false
+header:
+  og_image: /assets/images/substack/2026-12-27-strategy-map.png
 permalink: /field-notes/how-should-applied-ai-services-be/
 ---
 

@@ -8,7 +8,7 @@ Why not a full repost: two full copies compete in search, and a reader who finis
 
 1. **Archive.** Copy `published.md`, `summary.md`, `publish-kit.md` and `charts/` into `_substack/NN-slug/`. Add a row to `_substack/README.md`.
 2. **Key chart.** Copy the lead chart to `assets/images/substack/YYYY-MM-DD-<name>.png`.
-3. **Site post.** Create `_posts/YYYY-MM-DD-<substack-slug>.md` from the Issue 1 post: same title, subtitle as `excerpt`, category `Field Notes`, `permalink: /field-notes/<substack-slug>/` (the category has a space, so without it the URL gets `%20`), TLDR, key chart, opening paragraph, then the "Read the full post" button and `{% include substack-subscribe.html %}`. Use the publish date on Substack.
+3. **Site post.** Create `_posts/YYYY-MM-DD-<substack-slug>.md` from the Issue 1 post: same title, subtitle as `excerpt`, category `Field Notes`, `permalink: /field-notes/<substack-slug>/` (the category has a space, so without it the URL gets `%20`), TLDR, key chart, opening paragraph, then the "Read the full post" button and `{% include substack-subscribe.html %}`. Use the publish date on Substack. In front matter, set `tags:` to the post's Substack tags, exactly, and `header: og_image: /assets/images/substack/<key chart>.png` so shared links show the chart.
 4. **Index.** Add a line under "Field Notes" in `_pages/flaneur.md` (newest first) with a Post button and a Substack button.
 5. **Check.** `bundle exec jekyll serve`, open the post and /flaneur/, click both links.
 6. **Share.** LinkedIn post links to Substack, not to the site.

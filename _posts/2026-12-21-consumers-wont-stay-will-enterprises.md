@@ -5,9 +5,12 @@ categories:
   - Field Notes
 tags:
   - Applied AI
-  - Generative AI
-  - Paper Review
+  - Economics
+  - Enterprise AI
+  - Competition
 toc: false
+header:
+  og_image: /assets/images/substack/2026-12-21-retention.png
 permalink: /field-notes/consumers-wont-stay-will-enterprises/
 ---
 
