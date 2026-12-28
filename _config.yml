@@ -23,7 +23,7 @@ email: thyu538@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Data scientist/economist at Ode with Anthropic. Personal webpage of Tom Yu.
 # baseurl: /about # the subpath of your site, e.g. /blog
-url: https://www.tomhsyu.com # the base hostname & protocol for your site, e.g. http://example.com
+url: https://tomhsyu.com # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username:
 github_username:  TomHSYu
 
